@@ -1,7 +1,7 @@
  # Load the dataset
 import pandas as pd
 import pymysql
-df = pd.read_csv(r"C:/Project/CropPredictionSystem (3)/CropPredictionSystem/Recommendationsystem/Crop_recommendation.csv", encoding='unicode_escape')
+df = pd.read_csv(r"C:/Project/skinPredictionSystem (3)/skinPredictionSystem/Recommendationsystem/skin_recommendation.csv", encoding='unicode_escape')
 con=pymysql.connect(host="localhost",user="root",password="root",database="crop")
 N=df['N']
 P=df['P']
@@ -18,5 +18,6 @@ for i in range(len(label)):
     cur.execute(sql,values)
     con.commit()
     
+
 
 
